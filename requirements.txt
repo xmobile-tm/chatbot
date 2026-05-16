@@ -1,0 +1,8 @@
+fastapi
+uvicorn[standard]
+python-multipart       # for audio file uploads
+httpx                  # async HTTP calls to llama-server, whisper-server
+psycopg2-binary        # postgres
+chromadb               # vector store (local, no server needed)
+openai                 # used as SDK only, pointed at local llama-server
+python-dotenv
